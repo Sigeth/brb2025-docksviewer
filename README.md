@@ -14,7 +14,10 @@ brb{w3ll_th15_w45_4_v3ry_st1nky_s1tu4t10n_bu7_n0w_y0u_c4n_p4ss!}
 ```
 
 ### Deployment
-`docker compose up` in project's root directory, access the challenge on `localhost:8080`
+`docker compose up` in project's root directory, access the challenge on `http://localhost:8080`
 
 ### Stats
 3 teams out of 52 have pwned this challenge: AZGAR, Synactiv Dojo and Acceis x Bsecure
+
+## Writeup
+You can find a solve script in `solve.py`. Note that SHA256 hashes always change so you have to edit it manually and understand which hash to use.
