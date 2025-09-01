@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/public/css/admin.css" />
+    <title>DocksViewer - Admin Dashboard</title>
+</head>
+<body>
+<!-- Dashboard Header -->
+<div class="dashboard-header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v9"></path>
+                    <path d="M17.5 7.5L12 3 6.5 7.5"></path>
+                    <path d="M3 14l4.5 4.5"></path>
+                    <path d="M21 14l-4.5 4.5"></path>
+                    <path d="M12 12v9"></path>
+                    <path d="M7.5 16.5L12 21l4.5-4.5"></path>
+                </svg>
+                DocksViewer Admin
+            </div>
+            <div class="user-info">
+                <div class="user-avatar">FP</div>
+                <div class="user-name">Fred Pirate</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Dashboard Content -->
+<div class="dashboard-content">
+    <div class="container">
+        <h1 class="dashboard-title">Port Operations Dashboard</h1>
+
+        <!-- Weather Widget -->
+        <div class="weather-widget">
+            <div class="weather-info">
+                <div class="weather-desc">Partly Cloudy</div>
+                <div class="weather-temp">23°C</div>
+                <div class="weather-details">
+                    <div class="weather-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v2"></path>
+                            <path d="M12 20v2"></path>
+                            <path d="M2 12h2"></path>
+                            <path d="M20 12h2"></path>
+                            <path d="M6.34 6.34l1.42 1.42"></path>
+                            <path d="M16.24 16.24l1.42 1.42"></path>
+                            <path d="M6.34 17.66l1.42-1.42"></path>
+                            <path d="M16.24 7.76l1.42-1.42"></path>
+                        </svg>
+                        Sunrise: 06:15
+                    </div>
+                    <div class="weather-detail">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v2"></path>
+                            <path d="M12 20v2"></path>
+                            <path d="M2 12h2"></path>
+                            <path d="M20 12h2"></path>
+                            <path d="M6.34 6.34l1.42 1.42"></path>
+                            <path d="M16.24 16.24l1.42 1.42"></path>
+                            <path d="M6.34 17.66l1.42-1.42"></path>
+                            <path d="M16.24 7.76l1.42-1.42"></path>
+                        </svg>
+                        Sunset: 19:45
+                    </div>
+                </div>
+            </div>
+            <div class="weather-condition">
+                <div class="weather-icon">☁️</div>
+                <div class="weather-detail">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path>
+                    </svg>
+                    Wind: 15 km/h
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>Vessels in Port</h3>
+                <div class="stat-value">8</div>
+                <div class="stat-description">2 arriving today</div>
+            </div>
+            <div class="stat-card">
+                <h3>Dock Occupancy</h3>
+                <div class="stat-value">65%</div>
+                <div class="stat-description">7 docks available</div>
+            </div>
+            <div class="stat-card">
+                <h3>Today's Operations</h3>
+                <div class="stat-value">5</div>
+                <div class="stat-description">3 loading, 2 unloading</div>
+            </div>
+            <div class="stat-card">
+                <h3>Active Crew</h3>
+                <div class="stat-value">38</div>
+                <div class="stat-description">10 on standby</div>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="map-container">
+            <div class="map-placeholder">
+                <div class="map-overlay">
+                    <div style="text-align: center;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="10" r="3"></circle>
+                            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"></path>
+                        </svg>
+                        <div>Port Overview Map</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-controls">
+            <div class="search-box">
+                <div class="search-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+                <input type="text" placeholder="Search vessels...">
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">Status:</span>
+                <select class="filter-select">
+                    <option value="all">All</option>
+                    <option value="docked">Docked</option>
+                    <option value="arriving">Arriving</option>
+                    <option value="departing">Departing</option>
+                    <option value="maintenance">Maintenance</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">Vessel Type:</span>
+                <select class="filter-select">
+                    <option value="all">All Types</option>
+                    <option value="container">Container Ship</option>
+                    <option value="bulk">Bulk Carrier</option>
+                    <option value="tanker">Oil Tanker</option>
+                    <option value="cargo">Cargo Vessel</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Vessels Section -->
+        <h2 class="section-title">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20h20"></path>
+                <path d="M5 20c0-5 4-5 4-10s-4-5-4-10"></path>
+                <path d="M19 20c0-5-4-5-4-10s4-5 4-10"></path>
+                <path d="M12 4v16"></path>
+            </svg>
+            Active Vessels
+        </h2>
+
+        <div class="vessels-container">
+            {% for boat in boats %}
+            <div class="vessel-card">
+                <div class="vessel-header">
+                    <h3>{{ boat.name }}</h3>
+                    <div class="vessel-status status-{{ boat.status | lower }}">{{ boat.status }}</div>
+                </div>
+                <div class="vessel-image">
+                    <img src="data:image/png;base64, {{ get_url(url=boat.image_url, headers=["Authorization", "Bearer zerodai:lemotdepassedezerodai"]) | safe }}" alt="{{ boat.name }}" />
+                </div>
+                <div class="vessel-content">
+                    <div class="vessel-info">
+                        {% for key, value in boat.infos %}
+                        <div class="vessel-info-item">
+                            <span class="vessel-info-label">{{ key | capitalize }}:</span>
+                            <span>{{ value }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                    <button class="btn vessel-access" data-vessel="vessel{{ loop.index }}">Access</button>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<!-- Modals -->
+<!-- Fred, if you forgot how to add the boat, check /app/templates/admin.html
+You will find how to change this page -->
+{# You just have to change the file boats.json to change every informations about the boats
+I'm working hard to get this automated, by now we have to do it by hand #}
+{% for boat in boats %}
+<div class="modal-overlay" id="vessel{{ loop.index }}Modal">
+    <div class="modal">
+        {{ get_url(url=boat.desc_url, headers=["Authorization", "Bearer zerodai:lemotdepassedezerodai"]) | safe }}
+    </div>
+</div>
+{% endfor %}
+
+<script>
+    // Modal functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const vesselAccessButtons = document.querySelectorAll('.vessel-access');
+        const modalCloseButtons = document.querySelectorAll('.modal-close');
+        const modalOverlays = document.querySelectorAll('.modal-overlay');
+
+        // Open modal when clicking the Access button
+        vesselAccessButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const vesselId = this.getAttribute('data-vessel');
+                const modalId = vesselId + 'Modal';
+                const modal = document.getElementById(modalId);
+                if (modal) {
+                    modal.classList.add('active');
+                }
+            });
+        });
+
+        // Close modal when clicking the close button
+        modalCloseButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const modal = this.closest('.modal-overlay');
+                modal.classList.remove('active');
+            });
+        });
+
+        // Close modal when clicking outside the modal content
+        modalOverlays.forEach(overlay => {
+            overlay.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>

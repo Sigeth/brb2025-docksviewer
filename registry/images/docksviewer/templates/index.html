@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block stylesheet %}"/public/css/index.css"{% endblock stylesheet %}
+{% block title %}DocksViewer{% endblock title %}
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Real-time Port Management at Your Fingertips</h1>
+        <p>Track every vessel in your port with precision. DocksViewer provides comprehensive monitoring of all boats and ships currently docked or in transit.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+    <div class="container">
+        <h2 class="section-title">Powerful Port Monitoring Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-img">
+                    <img src="/public/img/real-time-tracking.png" alt="Real-time Tracking" />
+                </div>
+                <div class="feature-content">
+                    <h3>Real-time Tracking</h3>
+                    <p>Monitor all vessels in your port with up-to-the-minute location data. Know exactly where each boat is at any given moment.</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-img">
+                    <img src="/api/placeholder/400/320" alt="Vessel Information" />
+                </div>
+                <div class="feature-content">
+                    <h3>Comprehensive Vessel Information</h3>
+                    <p>Access detailed information about each vessel, including specifications, ownership, arrival/departure times, and docking location.</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-img">
+                    <img src="/api/placeholder/400/320" alt="Dock Management" />
+                </div>
+                <div class="feature-content">
+                    <h3>Dock Management</h3>
+                    <p>Optimize dock space allocation and track occupancy rates. Plan ahead with upcoming arrivals and departures.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About DocksViewer</h2>
+                <p>DocksViewer was born from a vision to revolutionize port management through technology. Established by a team of maritime experts and software engineers, we recognized the challenges port operators face in monitoring vessel activities efficiently.</p>
+                <p>Since our founding, we've been dedicated to creating intuitive, powerful tools that enhance port management practices. Our system is currently being used in over 50 ports worldwide, helping operators track vessels, optimize dock space, and improve overall efficiency.</p>
+                <p>Our mission is to continue innovating and expanding our solutions to meet the evolving needs of port operators globally. With DocksViewer, we're bringing the future of maritime management to ports of all sizes.</p>
+            </div>
+            <div class="about-img">
+                <img src="/public/img/our-team.png" alt="DocksViewer Team" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p><i>📍</i> 123 Harbor Drive, Port City, PC 12345</p>
+                <p><i>📱</i> +1 (555) 123-4567</p>
+                <p><i>✉️</i> info@docksviewer.com</p>
+                <p><i>⏰</i> Monday - Friday: 9:00 AM - 5:00 PM</p>
+                <div class="social-links">
+                    <a href="#"><i>📘</i></a>
+                    <a href="#"><i>📷</i></a>
+                    <a href="#"><i>🐦</i></a>
+                    <a href="#"><i>💼</i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock content %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block stylesheet %}"/public/css/html_error.css"{% endblock stylesheet %}
+{% block title %}404 Not Found{% endblock title %}
+{% block content %}
+<!-- 404 Error Section -->
+<section class="error-section">
+    <div class="container error-container">
+        <h1 class="error-code">404</h1>
+        <h2 class="error-title">Page Not Found</h2>
+        <p class="error-message">{{ error_message }}</p>
+
+        <div class="boat-animation">
+            <div class="boat">
+                <svg width="60" height="40" viewBox="0 0 60 40" fill="white">
+                    <path d="M50,20 L55,20 L55,25 L50,25 Z"></path>
+                    <path d="M10,20 L50,20 L50,30 C50,30 30,35 10,30 Z"></path>
+                    <path d="M30,10 L30,20 L40,20 Z"></path>
+                </svg>
+            </div>
+            <div class="wave"></div>
+        </div>
+
+        <div class="error-actions">
+            <a href="/" class="btn">Back to Home</a>
+            <a href="/#contact" class="btn btn-secondary">Contact Support</a>
+        </div>
+    </div>
+</section>
+{% endblock content %}

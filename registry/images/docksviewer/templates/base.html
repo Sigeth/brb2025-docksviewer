@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/public/css/base.css" />
+    <link rel="stylesheet" href={% block stylesheet %}{% endblock stylesheet %} />
+    <title>{% block title %}{% endblock title %}</title>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3v9"></path>
+                    <path d="M17.5 7.5L12 3 6.5 7.5"></path>
+                    <path d="M3 14l4.5 4.5"></path>
+                    <path d="M21 14l-4.5 4.5"></path>
+                    <path d="M12 12v9"></path>
+                    <path d="M7.5 16.5L12 21l4.5-4.5"></path>
+                </svg>
+                DocksViewer
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/#features">Features</a></li>
+                    <li><a href="/#about">About Us</a></li>
+                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/login" class="btn">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="main-content">
+        {% block content %}{% endblock content %}
+    </div>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>DocksViewer</h3>
+                    <p>Advanced port management solutions for real-time vessel tracking and dock optimization.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/#features">Features</a></li>
+                        <li><a href="/#about">About Us</a></li>
+                        <li><a href="/#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Vessel Tracking</a></li>
+                        <li><a href="#">Dock Management</a></li>
+                        <li><a href="#">Port Analytics</a></li>
+                        <li><a href="#">Custom Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Subscribe</h3>
+                    <p>Stay updated with our newsletter</p>
+                    <form>
+                        <div class="form-group">
+                            <label>
+                                <input type="email" placeholder="Enter your email" required>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DocksViewer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

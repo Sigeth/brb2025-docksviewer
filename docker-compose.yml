@@ -1,0 +1,25 @@
+services:
+  registry.local:
+    build: ./registry
+    networks:
+      - internal
+  docksviewer.local:
+    build: ./registry/images/docksviewer
+    ports:
+      - "8080:80"
+    environment:
+    # change admin password here
+    # tr -dc 'A-Za-z0-9!?%\$&-' < /dev/urandom| head -c 48
+      ADMIN_PASSWORD: "10hi5ZVaeFt88i3Xms$IF2kmdDJ-H&FxvBSaS9Ac8jo-9S8i"
+    networks:
+      - default
+      - internal
+  boats.local:
+    build: ./registry/images/boats
+    networks:
+      - internal
+
+networks:
+  default:
+  internal:
+    internal: true

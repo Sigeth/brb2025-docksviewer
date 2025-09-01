@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/public/css/login.css" />
+    <title>Login - DocksViewer</title>
+</head>
+<body>
+<!-- Ocean Animation Background -->
+<div class="ocean">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+</div>
+
+<!-- Animated Boats -->
+<div class="boats">
+    <div class="boat"></div>
+    <div class="boat"></div>
+    <div class="boat"></div>
+</div>
+
+<!-- Back to Site Link -->
+<a href="/" class="back-to-site">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    Back to Site
+</a>
+
+<!-- Login Form Container -->
+<div class="login-container">
+    <div class="logo">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v9"></path>
+            <path d="M17.5 7.5L12 3 6.5 7.5"></path>
+            <path d="M3 14l4.5 4.5"></path>
+            <path d="M21 14l-4.5 4.5"></path>
+            <path d="M12 12v9"></path>
+            <path d="M7.5 16.5L12 21l4.5-4.5"></path>
+        </svg>
+        DocksViewer
+    </div>
+
+    <h1>Welcome Back</h1>
+
+    <!-- Error Message -->
+    {% if error %}
+    <div class="error-message">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        Incorrect password. Please try again or reset your password.
+    </div>
+    {% endif %}
+
+    <form action="/login" method="POST">
+        <div class="input-group{% if error %} error{% endif %}">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+
+        <div class="input-group{% if error %} error{% endif %}">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="remember-forgot">
+            <div class="remember">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember me</label>
+            </div>
+            <a href="#" class="forgot-password">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn">Sign In</button>
+    </form>
+
+    <div class="register">
+        Don't have an account? <a href="#">Register now</a>
+    </div>
+</div>
+</body>
+</html>

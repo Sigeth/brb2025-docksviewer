@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Atlantic Navigator",
+    "image_url": "http://boats.local/img/atlantic_navigator.png",
+    "status": "Docked",
+    "desc_url": "http://boats.local/modal/atlantic_navigator.html",
+    "infos": {
+      "type": "Container Ship",
+      "location": "Terminal 3, Berth 7",
+      "arrived": "April 5, 2025 06:45",
+      "operation": "Unloading (42%)"
+    },
+    "registry_url": "http://registry.local"
+  },
+  {
+    "name": "Pacific Serenity",
+    "image_url": "http://boats.local/img/pacific_serenity.png",
+    "status": "Arriving",
+    "desc_url": "http://boats.local/modal/pacific_serenity.html",
+    "infos": {
+      "type": "Bulk Carrier",
+      "ETA": "Today, 16:30",
+      "assigned": "Terminal 2, Berth 4",
+      "distance": "28 nautical miles"
+    },
+    "registry_url": "http://registry.local"
+  },
+  {
+    "name": "Global Venture",
+    "image_url": "http://boats.local/img/global_venture.png",
+    "status": "Departing",
+    "desc_url": "http://boats.local/modal/global_venture.html",
+    "infos": {
+      "type": "Oil Tanker",
+      "location": "Terminal 1, Berth 2",
+      "departing": "Today, 19:00",
+      "destination": "Rotterdam, Netherlands"
+    },
+    "registry_url": "http://registry.local"
+  },
+  {
+    "name": "Nordic Explorer",
+    "image_url": "maintenance",
+    "status": "Maintenance",
+    "desc_url": "maintenance",
+    "infos": {
+      "type": "Cargo Vessel",
+      "location": "Drydock 2",
+      "start_date": "April 3, 2025",
+      "completion": "April 8, 2025 (Est.)"
+    },
+    "registry_url": "http://registry.local"
+  }
+]

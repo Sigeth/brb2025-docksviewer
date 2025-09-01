@@ -1,0 +1,2 @@
+User-Agent: *
+Disallow: /note_for_fred_6c346aca135a09698d7bb2bb1eff61d9
